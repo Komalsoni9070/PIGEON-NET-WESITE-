@@ -1,0 +1,57 @@
+[
+  {
+    "id": "rev-1",
+    "name": "Amit Sharma",
+    "location": "Gaur City 2, Greater Noida West",
+    "service": "Balcony Pigeon Net",
+    "rating": 5,
+    "date": "2026-10-04",
+    "verified": true,
+    "comment": "Excellent service by the Golu Pigeon Net Service team! Pigeons had created a huge mess on our 14th-floor balcony. I called in the morning and they completed the installation by 3 PM. High-grade Garware net with a 5-year warranty card—super clean look with an unobstructed view. Highly recommended!",
+    "photo": "assets/images/review-sample-1.jpg"
+  },
+  {
+    "id": "rev-2",
+    "name": "Pooja Verma",
+    "location": "Indirapuram, Ghaziabad",
+    "service": "Window & AC Bird Netting",
+    "rating": 5,
+    "date": "2026-09-28",
+    "verified": true,
+    "comment": "Pigeons were constantly nesting behind our bedroom window and AC outdoor unit, causing an unpleasant odor. The team installed stainless steel spikes and heavy-duty netting. Now both the balcony and window stay spotless, and pricing was very reasonable.",
+    "photo": "assets/images/review-sample-2.jpg"
+  },
+  {
+    "id": "rev-3",
+    "name": "Rajesh Malhotra",
+    "location": "Sector 78, Noida",
+    "service": "Balcony Safety Net",
+    "rating": 5,
+    "date": "2026-09-15",
+    "verified": true,
+    "comment": "Very neat finishing. They used 316-grade stainless steel wire rope that never rusts. The technicians worked carefully wearing full safety harnesses. Completely satisfied!",
+    "photo": "assets/images/balcony-net.jpg"
+  },
+  {
+    "id": "rev-4",
+    "name": "Vikram Singh",
+    "location": "Raj Nagar Extension, Ghaziabad",
+    "service": "Anti-Bird Spikes",
+    "rating": 4,
+    "date": "2026-08-30",
+    "verified": true,
+    "comment": "Installed polycarbonate-base SS bird spikes along our window ledges and pipes. Pigeons stopped perching immediately. Work was completed on schedule with great care.",
+    "photo": "assets/images/bird-spikes.jpg"
+  },
+  {
+    "id": "rev-5",
+    "name": "Sunita Aggarwal",
+    "location": "Crossings Republik, Ghaziabad",
+    "service": "Duct Area Shaft Netting",
+    "rating": 5,
+    "date": "2026-08-12",
+    "verified": true,
+    "comment": "Solved the pigeon issue in our apartment shaft completely. Installed heavy-duty rope netting that sealed the entire duct area without blocking natural airflow.",
+    "photo": "assets/images/duct-net.jpg"
+  }
+]

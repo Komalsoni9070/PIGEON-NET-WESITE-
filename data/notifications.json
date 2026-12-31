@@ -1,0 +1,77 @@
+﻿[
+    {
+        "id":  "notif-1798724580985",
+        "eventType":  "Website Visitor Alert",
+        "timestamp":  "2026-12-31T13:43:00.985Z",
+        "_subject":  "New Customer Visited Golu Pigeon Net Service Website",
+        "Device":  "Desktop",
+        "ScreenSize":  "1536x730",
+        "Referrer":  "Direct Visit",
+        "PageURL":  "http://localhost:8080/",
+        "Timezone":  "Asia/Calcutta",
+        "VisitedAt":  "31/12/2026, 7:13:00 pm"
+    },
+    {
+        "value":  [
+                      {
+                          "id":  "notif-1798717162206",
+                          "eventType":  "Website Visitor Alert",
+                          "timestamp":  "2026-12-31T11:39:22.206Z",
+                          "_subject":  "New Customer Visited Golu Pigeon Net Service Website",
+                          "Device":  "Desktop",
+                          "ScreenSize":  "1536x730",
+                          "Referrer":  "Direct Visit",
+                          "PageURL":  "http://localhost:8080/",
+                          "Timezone":  "Asia/Calcutta",
+                          "VisitedAt":  "31/12/2026, 5:09:22 pm"
+                      },
+                      {
+                          "value":  [
+                                        {
+                                            "id":  "notif-1798716386694",
+                                            "eventType":  "Website Visitor Alert",
+                                            "timestamp":  "2026-12-31T11:26:26.694Z",
+                                            "_subject":  "New Customer Visited Golu Pigeon Net Service Website",
+                                            "Device":  "Desktop",
+                                            "ScreenSize":  "1462x743",
+                                            "Referrer":  "Direct Visit",
+                                            "PageURL":  "http://localhost:8080/",
+                                            "Timezone":  "Asia/Calcutta",
+                                            "VisitedAt":  "31/12/2026, 4:56:26 pm"
+                                        },
+                                        {
+                                            "value":  [
+                                                          {
+                                                              "id":  "notif-1797506440888",
+                                                              "eventType":  "Website Visitor Alert",
+                                                              "timestamp":  "2026-12-17T11:20:40.888Z",
+                                                              "_subject":  "New Customer Visited Golu Pigeon Net Service Website",
+                                                              "Device":  "Desktop",
+                                                              "ScreenSize":  "1462x743",
+                                                              "Referrer":  "Direct Visit",
+                                                              "PageURL":  "http://localhost:8080/",
+                                                              "Timezone":  "Asia/Calcutta",
+                                                              "VisitedAt":  "17/12/2026, 4:50:40 pm"
+                                                          },
+                                                          {
+                                                              "id":  "notif-1797505905179",
+                                                              "eventType":  "Website Visitor Alert",
+                                                              "timestamp":  "2026-12-17T11:11:45.179Z",
+                                                              "_subject":  "New Customer Visited Golu Pigeon Net Service Website",
+                                                              "Device":  "Desktop",
+                                                              "ScreenSize":  "1462x743",
+                                                              "Referrer":  "Direct Visit",
+                                                              "PageURL":  "http://localhost:8080/",
+                                                              "Timezone":  "Asia/Calcutta",
+                                                              "VisitedAt":  "17/12/2026, 4:41:45 pm"
+                                                          }
+                                                      ],
+                                            "Count":  2
+                                        }
+                                    ],
+                          "Count":  2
+                      }
+                  ],
+        "Count":  2
+    }
+]
