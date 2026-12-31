@@ -4,7 +4,7 @@ A modern, high-conversion, and fully responsive website designed for **Golu Pige
 
 ---
 
-## 🌟 Key Features
+##   Key Features
 
 ### 1. Premium and Modern Design (Rich Aesthetics)
 
@@ -57,7 +57,7 @@ The website includes the following services:
 
 ---
 
-## 🚀 How to Run the Website
+##  How to Run the Website
 
 You can run this website using two simple methods.
 
