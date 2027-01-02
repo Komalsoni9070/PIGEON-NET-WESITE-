@@ -13,7 +13,7 @@ A modern, high-conversion, animated website for **Golu Pigeon Net Service**, bui
    - Smooth scroll-reveal animations (`IntersectionObserver`), hover zoom effects, and full `prefers-reduced-motion` accessibility support
 
 2. **Visitor Email Notifications & Quick Star Rating**:
-   - Automatic once-per-session visitor alert sent to the owner email (`sonikomal9710@gmail.com`) via FormSubmit and logged locally via `/api/notifications`
+   - Automatic once-per-session visitor alert sent to the owner email (`Ritiksoni7827@gmail.com`) via FormSubmit and logged locally via `/api/notifications`
    - Interactive 1–5 star Quick Rating widget that updates the live review scoreboard and sends instant email alerts
    - Booking and full review submissions also trigger instant owner email notifications
 
@@ -25,7 +25,7 @@ A modern, high-conversion, animated website for **Golu Pigeon Net Service**, bui
 
 4. **Interactive Price Calculator & Services**:
    - Real-time balcony dimensions estimator (Length × Height) with net grade selection and optional SS Bird Spikes
-   - 1-click WhatsApp quote & booking dispatch (`+91 96549 26882`)
+   - 1-click WhatsApp quote & booking dispatch (`+91 78276 20685`)
 
 ---
 
@@ -74,6 +74,6 @@ A modern, high-conversion, animated website for **Golu Pigeon Net Service**, bui
 
 ## Customization
 
-- **Phone / WhatsApp Number**: Update `9654926882` in `index.html` and `app.js`.
+- **Phone / WhatsApp Number**: Update `7827620685` in `index.html` and `app.js`.
 - **Owner Notification Email**: Update `OWNER_NOTIFICATION_CONFIG.email` and `formSubmitEndpoint` in `app.js`, and the footer link in `index.html`.
 - **Rates & Pricing**: Update option values inside `#calcNetType` in `index.html`.

@@ -4,5 +4,6 @@ antigravity practice/
 komal portfolio/
 PIGEON-NET-WESITE-/
 *.tmp
+*.zip
 .DS_Store
 Thumbs.db

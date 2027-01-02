@@ -20,8 +20,8 @@ const STORE_NAME = 'reviews';
 
 // Owner Email Notification Config (change email here anytime)
 const OWNER_NOTIFICATION_CONFIG = {
-  email: 'sonikomal9710@gmail.com',
-  formSubmitEndpoint: 'https://formsubmit.co/ajax/sonikomal9710@gmail.com',
+  email: 'Ritiksoni7827@gmail.com',
+  formSubmitEndpoint: 'https://formsubmit.co/ajax/Ritiksoni7827@gmail.com',
   notifyOnPageVisit: true,
   notifyOnRating: true,
   notifyOnBooking: true
@@ -783,7 +783,7 @@ function bookFromCalculator() {
   const spikes = document.getElementById('calcAddSpikes').checked ? 'Yes (+Bird Spikes)' : 'No';
 
   const msg = `Hello Golu Pigeon Net Service,%0A%0AI would like to book Balcony Pigeon Netting:%0A- Balcony Dimensions: ${length}ft x ${height}ft (${length * height} sq.ft)%0A- Quality: ${netName}%0A- Add Spikes: ${spikes}%0A- Calculator Estimate: ${priceText}%0A%0APlease schedule a free inspection visit.`;
-  window.open(`https://wa.me/919654926882?text=${msg}`, '_blank');
+  window.open(`https://wa.me/917827620685?text=${msg}`, '_blank');
 }
 
 // Hero Quick Quote (legacy fallback)
@@ -795,7 +795,7 @@ function handleHeroQuote(event) {
   const loc = document.getElementById('hqLocation').value.trim();
 
   const msg = `Hello Golu Pigeon Net Service,%0A%0AI need an instant quote:%0A- Name: ${name}%0A- Phone: ${phone}%0A- Service: ${service}%0A- Society/Location: ${loc}%0A%0APlease contact me soon.`;
-  window.open(`https://wa.me/919654926882?text=${msg}`, '_blank');
+  window.open(`https://wa.me/917827620685?text=${msg}`, '_blank');
 }
 
 // Quick book service from cards
@@ -836,7 +836,7 @@ function handleBookingSubmit(event) {
   const msg = `*New Free Site Inspection Booking*%0A%0A- Name: ${name}%0A- Mobile: ${phone}%0A- Society & Flat: ${society}%0A- Service: ${service}%0A- Preferred Time: ${time}%0A%0APlease confirm the site measurement technician visit.`;
   closeBookingModal();
   showToast('Booking request sent! Opening WhatsApp...');
-  window.open(`https://wa.me/919654926882?text=${msg}`, '_blank');
+  window.open(`https://wa.me/917827620685?text=${msg}`, '_blank');
 }
 
 // ==========================================================================
