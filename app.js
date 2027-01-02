@@ -286,7 +286,7 @@ function getLocalStorageReviews() {
   try {
     const raw = localStorage.getItem('golu_pigeon_reviews') || localStorage.getItem('komal_pigeon_reviews');
     if (raw) return JSON.parse(raw);
-  } catch (e) {}
+  } catch (e) { }
   setLocalStorageReviews(DEFAULT_REVIEWS);
   return DEFAULT_REVIEWS;
 }
@@ -294,7 +294,7 @@ function getLocalStorageReviews() {
 function setLocalStorageReviews(list) {
   try {
     localStorage.setItem('golu_pigeon_reviews', JSON.stringify(list));
-  } catch (e) {}
+  } catch (e) { }
 }
 
 function saveToLocalStorage(review) {
@@ -783,7 +783,7 @@ function bookFromCalculator() {
   const spikes = document.getElementById('calcAddSpikes').checked ? 'Yes (+Bird Spikes)' : 'No';
 
   const msg = `Hello Golu Pigeon Net Service,%0A%0AI would like to book Balcony Pigeon Netting:%0A- Balcony Dimensions: ${length}ft x ${height}ft (${length * height} sq.ft)%0A- Quality: ${netName}%0A- Add Spikes: ${spikes}%0A- Calculator Estimate: ${priceText}%0A%0APlease schedule a free inspection visit.`;
-  window.open(`https://wa.me/917827620685?text=${msg}`, '_blank');
+  window.open(`https://wa.me/919650261647?text=${msg}`, '_blank');
 }
 
 // Hero Quick Quote (legacy fallback)
@@ -795,7 +795,7 @@ function handleHeroQuote(event) {
   const loc = document.getElementById('hqLocation').value.trim();
 
   const msg = `Hello Golu Pigeon Net Service,%0A%0AI need an instant quote:%0A- Name: ${name}%0A- Phone: ${phone}%0A- Service: ${service}%0A- Society/Location: ${loc}%0A%0APlease contact me soon.`;
-  window.open(`https://wa.me/917827620685?text=${msg}`, '_blank');
+  window.open(`https://wa.me/919650261647?text=${msg}`, '_blank');
 }
 
 // Quick book service from cards
@@ -836,7 +836,7 @@ function handleBookingSubmit(event) {
   const msg = `*New Free Site Inspection Booking*%0A%0A- Name: ${name}%0A- Mobile: ${phone}%0A- Society & Flat: ${society}%0A- Service: ${service}%0A- Preferred Time: ${time}%0A%0APlease confirm the site measurement technician visit.`;
   closeBookingModal();
   showToast('Booking request sent! Opening WhatsApp...');
-  window.open(`https://wa.me/917827620685?text=${msg}`, '_blank');
+  window.open(`https://wa.me/919650261647?text=${msg}`, '_blank');
 }
 
 // ==========================================================================

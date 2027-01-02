@@ -25,7 +25,7 @@ A modern, high-conversion, animated website for **Golu Pigeon Net Service**, bui
 
 4. **Interactive Price Calculator & Services**:
    - Real-time balcony dimensions estimator (Length × Height) with net grade selection and optional SS Bird Spikes
-   - 1-click WhatsApp quote & booking dispatch (`+91 78276 20685`)
+   - 1-click WhatsApp quote & booking dispatch (`+91 96502 61647`)
 
 ---
 
@@ -74,6 +74,6 @@ A modern, high-conversion, animated website for **Golu Pigeon Net Service**, bui
 
 ## Customization
 
-- **Phone / WhatsApp Number**: Update `7827620685` in `index.html` and `app.js`.
+- **Phone / WhatsApp Number**: Update `9650261647` in `index.html` and `app.js`.
 - **Owner Notification Email**: Update `OWNER_NOTIFICATION_CONFIG.email` and `formSubmitEndpoint` in `app.js`, and the footer link in `index.html`.
 - **Rates & Pricing**: Update option values inside `#calcNetType` in `index.html`.
